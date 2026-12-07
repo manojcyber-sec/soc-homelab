@@ -45,4 +45,4 @@ Each exercise folder contains:
 
 ## About me
 
-Manojkumar — final-year B.Tech CSE student, focused on cybersecurity, targeting SOC Analyst (L1) roles. [LinkedIn](#) | [Resume](#)
+Manojkumar — final-year B.Tech CSE student, focused on cybersecurity, targeting SOC Analyst (L1) roles. 
