@@ -34,7 +34,7 @@ Each attack is run against a clean VM snapshot (`win10-lab-ready`), so every exe
 
 | # | Exercise | Technique | ATT&CK ID | Status |
 |---|---|---|---|---|
-| 01 | [Brute Force](01-brute-force/) | RDP/SMB brute force | T1110 | In progress |
+| 01 | [Brute Force](01-brute-force/) | RDP/SMB brute force | T1110 | Complete |
 | 02 | Phishing Payload | Malicious execution | TBD | Planned |
 | 03 | Privilege Escalation | TBD | TBD | Planned |
 
