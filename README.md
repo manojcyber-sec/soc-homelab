@@ -35,7 +35,7 @@ Each attack is run against a clean VM snapshot (`win10-lab-ready`), so every exe
 | # | Exercise | Technique | ATT&CK ID | Status |
 |---|---|---|---|---|
 | 01 | [Brute Force](01-brute-force/) | RDP/SMB brute force | T1110 | Complete |
-| 02 | Phishing Payload | Malicious execution | T1059.001 | Complete |
+| 02 | [Phishing Payload](02-phishing-payload/) | Malicious execution | T1059.001 | Complete |
 | 03 | Privilege Escalation | TBD | TBD | Planned |
 
 Each exercise folder contains:
